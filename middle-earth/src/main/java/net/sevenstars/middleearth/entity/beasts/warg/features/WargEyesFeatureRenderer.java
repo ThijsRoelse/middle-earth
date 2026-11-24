@@ -2,6 +2,7 @@ package net.sevenstars.middleearth.entity.beasts.warg.features;
 
 import com.google.common.collect.Maps;
 import net.minecraft.client.render.OverlayTexture;
+import net.minecraft.client.render.RenderLayers;
 import net.minecraft.client.render.command.OrderedRenderCommandQueue;
 import net.minecraft.client.render.entity.feature.FeatureRenderer;
 import net.minecraft.client.render.entity.feature.FeatureRendererContext;
@@ -32,12 +33,15 @@ public class WargEyesFeatureRenderer extends FeatureRenderer<WargEntityRenderSta
 
     @Override
     public void render(MatrixStack matrices, OrderedRenderCommandQueue queue, int light, WargEntityRenderState state, float limbAngle, float limbDistance) {
-        RenderUtil.renderCutoutTexture(this.getContextModel(), state, matrices, queue,
-                LOCATION_BY_VARIANT.get(state.eyeVariant), light, OverlayTexture.DEFAULT_UV);
-
         if(state.haveEmissiveEyes) {
-            RenderUtil.renderEmissiveTexture(this.getContextModel(), state, matrices, queue,
-                    EMISSIVE_TEXTURE, light, OverlayTexture.DEFAULT_UV);
+            queue.getBatchingQueue(1).submitModel(this.getContextModel(), state, matrices,
+                    RenderLayers.entityTranslucentEmissive(EMISSIVE_TEXTURE),
+                    light, OverlayTexture.DEFAULT_UV, -1, null, state.outlineColor, null);
+        }
+        else {
+            queue.getBatchingQueue(1).submitModel(this.getContextModel(), state, matrices,
+                    RenderLayers.entityCutoutNoCull(LOCATION_BY_VARIANT.get(state.eyeVariant)),
+                    light, OverlayTexture.DEFAULT_UV, -1, null, state.outlineColor, null);
         }
     }
 }
