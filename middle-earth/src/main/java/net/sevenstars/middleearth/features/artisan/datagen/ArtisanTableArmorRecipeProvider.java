@@ -864,6 +864,104 @@ public class ArtisanTableArmorRecipeProvider extends RecipeProvider {
                         .offerTo(exporter);
                 //endregion
 
+                //region DUNLAND
+                //T1
+                //T2
+                //T3
+                //T4
+                //T5 V1
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLAND_ISENSTEEL_LEGGINGS.getDefaultStack(), "leggings", DispositionType.EVIL, XP_T5)
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelArmorPlate.getItem()), steelArmorPlate.getComponentChanges()))
+                        .input(EquipmentItemsME.ROHIRRIC_SCALE_JACKET)
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelArmorPlate.getItem()), steelArmorPlate.getComponentChanges()))
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelScaleMail.getItem()), steelScaleMail.getComponentChanges()))
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelScaleMail.getItem()), steelScaleMail.getComponentChanges()))
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelScaleMail.getItem()), steelScaleMail.getComponentChanges()))
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelScaleMail.getItem()), steelScaleMail.getComponentChanges()))
+                        .criterion(hasItem(EquipmentItemsME.ROHIRRIC_SCALE_JACKET),
+                                conditionsFromItem(EquipmentItemsME.ROHIRRIC_SCALE_JACKET))
+                        .offerTo(exporter);
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLAND_ISENSTEEL_VAMBRACED_BOOTS.getDefaultStack(), "boots", DispositionType.EVIL, XP_T4)
+                        .input(Items.LEATHER)
+                        .input(Items.LEATHER)
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelArmorPlate.getItem()), steelArmorPlate.getComponentChanges()))
+                        .componentInput(new ComponentsIngredient(Ingredient.ofItems(steelArmorPlate.getItem()), steelArmorPlate.getComponentChanges()))
+                        .criterion(hasItem(steelArmorPlate.getItem()),
+                                conditionsFromItem(steelArmorPlate.getItem()))
+                        .offerTo(exporter);
+                //T5 V2
+                //CAPES
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLAND_TARTAN.getDefaultStack(), "back_attachment", DispositionType.EVIL)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.BRONZE_NUGGET)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .criterion(hasItem(ResourceItemsME.FABRIC),
+                                conditionsFromItem(ResourceItemsME.FABRIC))
+                        .offerTo(exporter);
+
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLAND_ISENSTEEL_CLOAK.getDefaultStack(), "back_attachment", DispositionType.EVIL)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.BRONZE_NUGGET)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .criterion(hasItem(ResourceItemsME.FABRIC),
+                                conditionsFromItem(ResourceItemsME.FABRIC))
+                        .offerTo(exporter);
+
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLENDING_WARLORD_CLOAK.getDefaultStack(), "back_attachment", DispositionType.EVIL)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.BRONZE_NUGGET)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .criterion(hasItem(ResourceItemsME.FABRIC),
+                                conditionsFromItem(ResourceItemsME.FABRIC))
+                        .offerTo(exporter);
+
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.DUNLAND_OATHSWORN_TARTAN.getDefaultStack(), "back_attachment", DispositionType.EVIL)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.BRONZE_NUGGET)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .criterion(hasItem(ResourceItemsME.FABRIC),
+                                conditionsFromItem(ResourceItemsME.FABRIC))
+                        .offerTo(exporter);
+
+                ArtisanTableRecipeJsonBuilder.createArtisanRecipe(itemLookup, RecipeCategory.COMBAT, EquipmentItemsME.WOLF_CAPE.getDefaultStack(), "back_attachment", DispositionType.NEUTRAL)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.BRONZE_NUGGET)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(Items.GREEN_DYE)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .input(ResourceItemsME.FABRIC)
+                        .criterion(hasItem(ResourceItemsME.FABRIC),
+                                conditionsFromItem(ResourceItemsME.FABRIC))
+                        .offerTo(exporter);
+                //endregion
+
                 //region DALE
 
                 //T1

@@ -3,6 +3,9 @@ package net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.ro
 import net.minecraft.client.model.*;
 import net.minecraft.client.render.entity.model.EntityModelPartNames;
 import net.minecraft.client.render.entity.state.BipedEntityRenderState;
+import net.minecraft.util.math.Vec3d;
+import net.sevenstars.middleearth.client.renderer.BipedEntityRenderStateAccess;
+import net.sevenstars.middleearth.utils.ToRad;
 
 public class RohanHairHelmetModel extends RohanHelmetModel {
     private static final float MAX_ANGLE_HAIR = 75f;
@@ -39,23 +42,11 @@ public class RohanHairHelmetModel extends RohanHelmetModel {
 
     @Override
     public void setAngles(BipedEntityRenderState bipedEntityRenderState) {
-        /*Vec3d velocity = bipedEntityRenderState.positionOffset;
-        double sqrVel = velocity.lengthSquared();
-        double speed = (sqrVel * 0.35f) + Math.sqrt(Math.abs(bipedEntityRenderState.limbFrequency)) * 0.4f;
-        double degree;
-
-        degree = 5 + (MAX_ANGLE_HAIR * speed);
-        degree = Math.max(2.5f, degree);
-        degree = Math.min(MAX_ANGLE_HAIR, degree);
-
-        if(bipedEntityRenderState.pitch < -0.75){
-            degree -= 45;
-        }else if(bipedEntityRenderState.pitch < -1.4){
-            degree -= 5;
-        }else {
-            degree -= 90;
-        }
-
-        this.hair.pitch = ToRad.ex(degree);*/
+        Vec3d velocity = ((BipedEntityRenderStateAccess) bipedEntityRenderState).getVelocity();
+        double sqrVel = velocity == null ? 0.0 : velocity.lengthSquared();
+        double speed = (sqrVel * 0.35f) + Math.sqrt(Math.abs(bipedEntityRenderState.limbSwingAmplitude)) * 0.4f;
+        double degree = Math.min(MAX_ANGLE_HAIR, MAX_ANGLE_HAIR * speed);
+        hair.resetTransform();
+        hair.pitch += ToRad.ex(degree);
     }
 }

@@ -1,5 +1,8 @@
 package net.sevenstars.middleearth.client.renderer.armor;
 
+import net.sevenstars.middleearth.client.model.equipment.chest.backAttachments.CloakCapeModel;
+import net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.dunland.DunlendingChiefHelmetModel;
+import net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.rohan.RohanHairHelmetModel;
 import org.jetbrains.annotations.Nullable;
 import net.fabricmc.fabric.api.client.rendering.v1.ArmorRenderer;
 import net.minecraft.client.render.*;
@@ -62,7 +65,8 @@ public class CustomArmorRenderer implements ArmorRenderer {
         if (contextModel == null) {
             queue.getBatchingQueue(batch).submitModel(model, state, matrices, layer, light, OverlayTexture.DEFAULT_UV, tint, null, 0, null);
         } else {
-            ArmorRenderer.submitTransformCopyingModel(contextModel, state, model, state, false, queue.getBatchingQueue(batch), matrices, layer, light,
+            boolean animateModel = model instanceof CloakCapeModel || model instanceof RohanHairHelmetModel || model instanceof DunlendingChiefHelmetModel;
+            ArmorRenderer.submitTransformCopyingModel(contextModel, state, model, state, animateModel, queue.getBatchingQueue(batch), matrices, layer, light,
                     OverlayTexture.DEFAULT_UV, tint, null, 0, null);
         }
     }

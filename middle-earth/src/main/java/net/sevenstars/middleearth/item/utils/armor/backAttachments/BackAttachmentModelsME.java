@@ -7,9 +7,11 @@ import net.sevenstars.middleearth.client.model.equipment.chest.backAttachments.u
 public enum BackAttachmentModelsME {
     SLIM_MODELS(new CapeSlimModel(CapeSlimModel.getTexturedModelData().createModel()), new UnarmoredCapeSlimModel(UnarmoredCapeSlimModel.getTexturedModelData().createModel())),
     MEDIUM_MODELS(new CapeMediumModel(CapeMediumModel.getTexturedModelData().createModel()), new UnarmoredCapeMediumModel(UnarmoredCapeMediumModel.getTexturedModelData().createModel())),
+    MEDIUM_FUR_MODELS(new CapeMediumFurModel(CapeMediumFurModel.getTexturedModelData().createModel()), new UnarmoredCapeMediumFurModel(UnarmoredCapeMediumFurModel.getTexturedModelData().createModel())),
     WIDE_MODELS(new CapeWideModel(CapeWideModel.getTexturedModelData().createModel()), new UnarmoredCapeWideModel(UnarmoredCapeWideModel.getTexturedModelData().createModel())),
     WIDE_PAULDRON_MODELS(new CapeWidePauldronModel(CapeWidePauldronModel.getTexturedModelData().createModel()), new UnarmoredCapeWidePauldronModel(UnarmoredCapeWidePauldronModel.getTexturedModelData().createModel())),
     FUR_MODELS(new FurCapeModel(FurCapeModel.getTexturedModelData().createModel()), new UnarmoredFurCapeModel(UnarmoredFurCapeModel.getTexturedModelData().createModel())),
+    WOLF_CAPE_MODELS(new WolfCapeModel(WolfCapeModel.getTexturedModelData().createModel()), new UnarmoredWolfCapeModel(UnarmoredWolfCapeModel.getTexturedModelData().createModel())),
     SURCOAT_MODELS(new CapeSurcoatModel(CapeSurcoatModel.getTexturedModelData().createModel()), new UnarmoredCapeSurcoatModel(UnarmoredCapeSurcoatModel.getTexturedModelData().createModel())),
     SURCOAT_FUR_MODELS(new FurSurcoatModel(FurSurcoatModel.getTexturedModelData().createModel()), new UnarmoredFurSurcoatModel(UnarmoredFurSurcoatModel.getTexturedModelData().createModel())),
     NAZGUL_ROBES_MODEL(new NazgulRobesModel(NazgulRobesModel.getTexturedModelData().createModel()), new NazgulRobesModel(NazgulRobesModel.getTexturedModelData().createModel())),

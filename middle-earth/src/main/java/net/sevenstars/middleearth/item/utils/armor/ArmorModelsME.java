@@ -1,5 +1,8 @@
 package net.sevenstars.middleearth.item.utils.armor;
 
+import net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.dunland.DunlendingChiefHelmetModel;
+import net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.dunland.DunlandHuskarlHelmetModel;
+import net.sevenstars.middleearth.client.model.equipment.head.helmets.humans.dunland.DunlandIsensteelHelmetModel;
 import net.sevenstars.middleearth.client.model.equipment.chest.*;
 import net.sevenstars.middleearth.client.model.equipment.head.helmets.*;
 import net.sevenstars.middleearth.client.model.equipment.head.helmets.dwarves.DwarvenMinerHelmetModel;
@@ -190,6 +193,11 @@ public class ArmorModelsME {
         GOBLIN_TOWN_HEAVY_NASAL_HELMET(EquipmentItemsME.GOBLIN_TOWN_HEAVY_NASAL_HELMET, new GoblinTownNasalHelmetModel(GoblinTownNasalHelmetModel.getTexturedModelData().createModel())),
         GOBLIN_TOWN_MANDIBLE_HELMET(EquipmentItemsME.GOBLIN_TOWN_MANDIBLE_HELMET, new MandibleHelmetModel(MandibleHelmetModel.getTexturedModelData().createModel())),
 
+        DUNLAND_ISENSTEEL_ORNAMENTED_HELMET(EquipmentItemsME.DUNLAND_ISENSTEEL_ORNAMENTED_HELMET, new DunlandIsensteelHelmetModel(DunlandIsensteelHelmetModel.getTexturedModelData().createModel())),
+        DUNLAND_ISENSTEEL_HELMET(EquipmentItemsME.DUNLAND_ISENSTEEL_HELMET, new DunlandIsensteelHelmetModel(DunlandIsensteelHelmetModel.getTexturedModelData().createModel())),
+        DUNLENDING_CHIEF_HELMET(EquipmentItemsME.DUNLENDING_CHIEF_HELMET, new DunlendingChiefHelmetModel(DunlendingChiefHelmetModel.getTexturedModelData().createModel())),
+        DUNLAND_HUSKARL_HELMET(EquipmentItemsME.DUNLAND_HUSKARL_HELMET, new DunlandHuskarlHelmetModel(DunlandHuskarlHelmetModel.getTexturedModelData().createModel())),
+
         HELMET_OF_HELM_HAMMERHAND(EquipmentItemsME.HELMET_OF_HELM_HAMMERHAND, new HammerhandHelmModel(HammerhandHelmModel.getTexturedModelData().createModel())),
         ;
 
@@ -250,6 +258,8 @@ public class ArmorModelsME {
         GOBLIN_TOWN_CARAPACE_HARNESS(EquipmentItemsME.GOBLIN_TOWN_CARAPACE_HARNESS, new GoblinChestplateModel(GoblinChestplateModel.getTexturedModelData().createModel())),
         GOBLIN_TOWN_CRUDE_SCALE_CHESTPLATE(EquipmentItemsME.GOBLIN_TOWN_CRUDE_SCALE_CHESTPLATE, new GoblinChestplateModel(GoblinChestplateModel.getTexturedModelData().createModel())),
         GOBLIN_TOWN_REINFORCED_CARAPACE(EquipmentItemsME.GOBLIN_TOWN_REINFORCED_CARAPACE, new GoblinChestplateModel(GoblinChestplateModel.getTexturedModelData().createModel())),
+
+        DUNLAND_ISENSTEEL_CHESTPLATE(EquipmentItemsME.DUNLAND_ISENSTEEL_CHESTPLATE, new HaltChestplateModel(HaltChestplateModel.getTexturedModelData().createModel())),
         ;
 
         private final Item item;
@@ -345,6 +355,14 @@ public class ArmorModelsME {
         DOL_GULDUR_STALKER_CAPE(BackAttachmentsME.DOL_GULDUR_STALKER_CAPE, BackAttachmentModelsME.MEDIUM_MODELS),
 
         ORTHANC_GUARD_CAPE(BackAttachmentsME.ORTHANC_GUARD_CAPE, BackAttachmentModelsME.MEDIUM_MODELS),
+
+        DUNLAND_TARTAN(BackAttachmentsME.DUNLAND_TARTAN, BackAttachmentModelsME.FUR_MODELS),
+        DUNLAND_ISENSTEEL_CLOAK(BackAttachmentsME.DUNLAND_ISENSTEEL_CLOAK, BackAttachmentModelsME.FUR_MODELS),
+        DUNLENDING_WARLORD_CLOAK(BackAttachmentsME.DUNLENDING_WARLORD_CLOAK, BackAttachmentModelsME.WIDE_PAULDRON_MODELS),
+        DUNLAND_OATHSWORN_TARTAN(BackAttachmentsME.DUNLAND_OATHSWORN_TARTAN, BackAttachmentModelsME.MEDIUM_FUR_MODELS),
+
+        WOLF_CAPE(BackAttachmentsME.WOLF_CAPE, BackAttachmentModelsME.WOLF_CAPE_MODELS),
+        SCRAT_CAPE(BackAttachmentsME.SCRAT_CAPE, BackAttachmentModelsME.WOLF_CAPE_MODELS),
 
         SKULL_SPIKES(BackAttachmentsME.SKULL_SPIKES, BackAttachmentModelsME.SKULL_SPIKES),
         ;

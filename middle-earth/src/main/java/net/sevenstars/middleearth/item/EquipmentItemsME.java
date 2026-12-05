@@ -161,6 +161,13 @@ public class EquipmentItemsME {
             (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FUR_T0), new Item.Settings()
                     .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.WHITE_FUR)));
 
+    public static final Item WOLF_CAPE = registerBackAttachment("wolf_cape",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.WOLF_CAPE)));
+    public static final Item SCRAT_CAPE = registerBackAttachment("scrat_cape",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.SCRAT_CAPE)));
+
     public static final Item BAGGY_HAT = registerCustomModelArmorPiece("baggy_hat",
             (settings) -> new CustomHelmetItem(ArmorMaterialsME.LEATHER_T1, settings), new Item.Settings());
     public static final Item CHAPERON = registerCustomModelArmorPiece("chaperon",
@@ -511,6 +518,86 @@ public class EquipmentItemsME {
             Item::new, new Item.Settings().horseArmor(ArmorMaterialsME.ROHIRRIC_HORSE_ARMOR.material())
                     .component(DataComponentTypesME.ARMOR_TIER_DATA, new ArmorTierDataComponent(ArmorMaterialsME.ROHIRRIC_HORSE_ARMOR.tier())).maxCount(1)
                     .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.ROHAN)));
+    //endregion
+
+    //region Dunland
+    public static final Item DUNLENDING_GAMBESON = registerArmorPiece("dunlending_gambeson",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.LEATHER_T1, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_LEATHER_BRACERS = registerArmorPiece("dunlending_leather_bracers",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.LEATHER_T1, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLAND_LEATHER_CAP = registerArmorPiece("dunland_leather_cap",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.LEATHER_T2, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ARMING_HELMET = registerArmorPiece("dunland_arming_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.LEATHER_T2, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_LEATHER_SCALES = registerArmorPiece("dunlending_leather_scales",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.LEATHER_T2, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_LEATHER_VEST = registerArmorPiece("dunland_leather_vest",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.LEATHER_T2, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLENDING_VISORED_HELMET = registerArmorPiece("dunlending_visored_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_WARRIOR_HELMET = registerArmorPiece("dunland_warrior_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_CHAIN_HAUBERK = registerArmorPiece("dunlending_chain_hauberk",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_REINFORCED_CHAINMAIL = registerArmorPiece("dunland_reinforced_chainmail",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_REINFORCED_SCALE_VEST = registerArmorPiece("dunland_reinforced_scale_vest",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_TAN_FUR_BOOTS = registerArmorPiece("dunlending_tan_fur_boots",
+            (settings) -> new CustomBootsItem(ArmorMaterialsME.IRON_T3, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLAND_HUSKARL_HELMET = registerCustomModelArmorPiece("dunland_huskarl_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.STEEL_T4, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_HUSKARL_CHESTPLATE = registerArmorPiece("dunland_huskarl_chestplate",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.STEEL_T4, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_HUSKARL_LEGGINGS = registerArmorPiece("dunland_huskarl_leggings",
+            (settings) -> new CustomLeggingsItem(ArmorMaterialsME.STEEL_T4, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_HUSKARL_VAMBRACED_BOOTS = registerArmorPiece("dunland_huskarl_vambraced_boots",
+            (settings) -> new CustomBootsItem(ArmorMaterialsME.STEEL_T4, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLAND_ISENSTEEL_ORNAMENTED_HELMET = registerDyeableCustomModelArmorPiece("dunland_isensteel_ornamented_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings()
+                    .component(DataComponentTypes.DYED_COLOR, new DyedColorComponent(0x3E4F6D))
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ISENSTEEL_HELMET = registerCustomModelArmorPiece("dunland_isensteel_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ISENSTEEL_CHESTPLATE = registerDyeableCustomModelArmorPiece("dunland_isensteel_chestplate",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLAND_ISENSTEEL_CLOAK))
+                    .component(DataComponentTypes.DYED_COLOR, new DyedColorComponent(0x743C3C))
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ISENSTEEL_LEGGINGS = registerArmorPiece("dunland_isensteel_leggings",
+            (settings) -> new CustomLeggingsItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ISENSTEEL_VAMBRACED_BOOTS = registerArmorPiece("dunland_isensteel_vambraced_boots",
+            (settings) -> new CustomBootsItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+
+    public static final Item DUNLENDING_CHIEF_HELMET = registerCustomModelArmorPiece("dunlending_chief_helmet",
+            (settings) -> new CustomHelmetItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_CHIEF_CHESTPLATE = registerArmorPiece("dunlending_chief_chestplate",
+            (settings) -> new CustomChestplateItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLENDING_WARLORD_CLOAK))
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_CHIEF_LEGGINGS = registerArmorPiece("dunlending_chief_leggings",
+            (settings) -> new CustomLeggingsItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_CHIEF_BOOTS = registerArmorPiece("dunlending_chief_boots",
+            (settings) -> new CustomBootsItem(ArmorMaterialsME.STEEL_T5, settings), new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLAND_TARTAN = registerBackAttachment("dunland_tartan",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLAND_TARTAN)).component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_ISENSTEEL_CLOAK = registerBackAttachment("dunland_isensteel_cloak",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLAND_ISENSTEEL_CLOAK)).component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_WARLORD_CLOAK = registerBackAttachment("dunlending_warlord_cloak",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLENDING_WARLORD_CLOAK)).component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLAND_OATHSWORN_TARTAN = registerBackAttachment("dunland_oathsworn_tartan",
+            (settings) -> new BackAttachmentItem(settings, ArmorMaterialsME.FABRIC_T0), new Item.Settings()
+                    .component(DataComponentTypesME.BACK_ATTACHMENT_DATA, BackAttachmentDataComponent.newBackAttachment(BackAttachmentsME.DUNLAND_OATHSWORN_TARTAN)).component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
     //endregion
 
     //region DALE

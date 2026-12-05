@@ -169,5 +169,8 @@ public class DyeablePiecesME {
 
         dyeablePieces.put(EquipmentItemsME.BROADHOOF_GOAT_PADDED_ARMOR, true);
         dyeablePieces.put(EquipmentItemsME.BROADHOOF_GOAT_ORNAMENTED_PADDED_ARMOR, true);
+
+        dyeablePieces.put(EquipmentItemsME.DUNLAND_ISENSTEEL_ORNAMENTED_HELMET, true);
+        dyeablePieces.put(EquipmentItemsME.DUNLAND_ISENSTEEL_CHESTPLATE, true);
     }
 }

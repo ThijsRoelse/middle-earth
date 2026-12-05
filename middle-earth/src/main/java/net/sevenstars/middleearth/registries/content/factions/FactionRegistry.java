@@ -31,6 +31,7 @@ public class FactionRegistry {
     public final static RegistryKey<Faction> SHIRE =  DynamicRegistriesME.of(FACTION_KEY, MiddleEarth.id("shire"));
     public final static RegistryKey<Faction> BRIGAND =  DynamicRegistriesME.of(FACTION_KEY, MiddleEarth.id("brigand"));
     public final static RegistryKey<Faction> WILD_GOBLINS =  DynamicRegistriesME.of(FACTION_KEY, MiddleEarth.id("wild_goblins"));
+    public final static RegistryKey<Faction> DUNLAND =  DynamicRegistriesME.of(FACTION_KEY, MiddleEarth.id("dunland"));
 
     public static void bootstrap(Registerable<Faction> context) {
         RegistryEntryLookup<Faction> registryEntryLookup = context.getRegistryLookup(FACTION_KEY);
@@ -51,6 +52,7 @@ public class FactionRegistry {
         register(context, registryEntryLookup, SHIRE, ShireFactionPool.SHIRE);
         register(context, registryEntryLookup, BRIGAND, BrigandFactionPool.BRIGAND);
         register(context, registryEntryLookup, WILD_GOBLINS, WildGoblinsFactionPool.WILD_GOBLIN);
+        register(context, registryEntryLookup, DUNLAND, DunlandFactionPool.DUNLAND);
     }
 
     private static void register(Registerable<Faction> context, RegistryEntryLookup<Faction> registryEntryLookup, RegistryKey<Faction> registryKey, Faction element){

@@ -24,14 +24,14 @@ public class BackAttachmentRenderer implements ArmorRenderer {
     public BackAttachmentRenderer() {
     }
 
-    static <S extends BipedEntityRenderState> void renderDyeableBackAttachment(MatrixStack matrices, OrderedRenderCommandQueue queue, int light, ItemStack stack, Model<? super S> model, S state, Identifier texture, boolean chestplate) {
+    static <S extends BipedEntityRenderState> void renderDyeableBackAttachment(MatrixStack matrices, OrderedRenderCommandQueue queue, int light, ItemStack stack, Model<? super S> model, S state, BipedEntityModel<BipedEntityRenderState> contextModel, Identifier texture, boolean chestplate) {
         int color;
         if (chestplate){
             color =  ColorHelper.fullAlpha(stack.get(DataComponentTypesME.BACK_ATTACHMENT_DATA).backAttachmentColor());
         } else {
             color = DyedColorComponent.getColor(stack, DyedColorComponent.DEFAULT_COLOR);
         }
-        CustomArmorRenderer.submit(matrices, queue, light, stack, model, state, null, RenderLayers.armorCutoutNoCull(texture), color, 0);
+        CustomArmorRenderer.submit(matrices, queue, light, stack, model, state, contextModel, RenderLayers.armorCutoutNoCull(texture), color, 0);
     }
 
     @Override
@@ -42,6 +42,7 @@ public class BackAttachmentRenderer implements ArmorRenderer {
             if (backAttachmentDataComponent != null) {
                 ChestplateAddonModel backAttachmentModel = ArmorModelsME.CustomBackAttachmentPairedModels.valueOf(backAttachmentDataComponent.backAttachment().getName().toUpperCase()).getModel().getUnarmoredModel();
                 backAttachmentModel.setVisible(false);
+                backAttachmentModel.head.visible = true;
                 backAttachmentModel.body.visible = true;
                 backAttachmentModel.rightArm.visible = true;
                 backAttachmentModel.leftArm.visible = true;
@@ -49,12 +50,12 @@ public class BackAttachmentRenderer implements ArmorRenderer {
                 backAttachmentModel.leftLeg.visible = true;
 
                 if (DyeablePiecesME.dyeableBackAttachments.containsKey(backAttachmentDataComponent.getBackAttachment())) {
-                    renderDyeableBackAttachment(matrices, queue, light, stack, backAttachmentModel, state, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + ".png"), false);
+                    renderDyeableBackAttachment(matrices, queue, light, stack, backAttachmentModel, state, contextModel, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + ".png"), false);
                     if (DyeablePiecesME.dyeableBackAttachments.get(backAttachmentDataComponent.backAttachment())){
-                        CustomArmorRenderer.renderTranslucentPiece(matrices, queue, light, stack, backAttachmentModel, state, null, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + "_overlay.png"));
+                        CustomArmorRenderer.renderTranslucentPiece(matrices, queue, light, stack, backAttachmentModel, state, contextModel, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + "_overlay.png"));
                     }
                 } else {
-                    CustomArmorRenderer.renderTranslucentPiece(matrices, queue, light, stack, backAttachmentModel, state, null, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + ".png"));
+                    CustomArmorRenderer.renderTranslucentPiece(matrices, queue, light, stack, backAttachmentModel, state, contextModel, Identifier.of(MiddleEarth.MOD_ID, "textures/models/back_attachment/" + backAttachmentDataComponent.backAttachment().getName() + ".png"));
                 }
             }
         }
