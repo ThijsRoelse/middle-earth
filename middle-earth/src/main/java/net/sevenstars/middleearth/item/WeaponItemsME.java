@@ -299,6 +299,50 @@ public class WeaponItemsME {
                     .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.ROHAN)));
     //endregion
 
+    //region DUNLAND
+    public static final Item DUNLENDING_SWORD = registerItemWithModel("dunlending_sword",
+            (settings) -> new CustomSwordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    public static final Item DUNLENDING_LONGSWORD = registerItemWithModel("dunlending_longsword",
+            (settings) -> new CustomLongswordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    public static final Item DUNLENDING_FALX = registerItemWithModel("dunlending_falx",
+            (settings) -> new CustomLongswordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    public static final Item DUNLENDING_DAGGER = registerItemWithModel("dunlending_dagger",
+            (settings) -> new CustomDaggerWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), false);
+    public static final Item DUNLENDING_AXE = registerItemWithModel("dunlending_axe",
+            (settings) -> new CustomAxeWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    /*public static final Item DUNLENDING_SPEAR = registerItemWithSpearModel("dunlending_spear",
+            (settings) -> new CustomSpearWeaponItem(ToolMaterialsME.STEEL, settings.spear(ToolMaterialsME.STEEL,
+                    1.05F, 1.075F, 0.5F, 3.0F,
+                    7.5F, 6.5F, 5.1F, 10.0F, 4.6F)),
+            new Item.Settings().component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));*/
+
+    public static final Item DUNLENDING_BOW = registerBigBowItem("dunlending_bow",
+            (settings) -> new CustomBowWeaponItem(RangedWeaponTypesME.BOW, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+    public static final Item DUNLENDING_LONGBOW = registerBigBowItem("dunlending_longbow",
+            (settings) -> new CustomLongbowWeaponItem(RangedWeaponTypesME.LONGBOW, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)));
+
+    public static final Item DUNLENDING_NOBLE_SWORD = registerItemWithModel("dunlending_noble_sword",
+            (settings) -> new CustomSwordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    public static final Item DUNLENDING_NOBLE_LONGSWORD = registerItemWithModel("dunlending_noble_longsword",
+            (settings) -> new CustomLongswordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+    public static final Item DUNLENDING_NOBLE_DAGGER = registerItemWithModel("dunlending_noble_dagger",
+            (settings) -> new CustomDaggerWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), false);
+    public static final Item DUNLENDING_NOBLE_AXE = registerItemWithModel("dunlending_noble_axe",
+            (settings) -> new CustomAxeWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
+                    .component(DataComponentTypesME.FACTION_DATA, new FactionDataComponent(FactionRegistry.DUNLAND)), true);
+
+    //endregion
+
     //region DALE
     public static final Item DALISH_SWORD = registerItemWithModel("dalish_sword",
             (settings) -> new CustomSwordWeaponItem(ToolMaterialsME.STEEL, settings), new Item.Settings()
